@@ -37,8 +37,12 @@ export const cv: Cv = {
           text: "International courier. Backend development of My DHL Workplace for ~5,000 couriers. Helped with a parcel locker platform from hardware to software, now running 3,000+ lockers. Also helped with a self-billing solution for service points processing 2M+ records per run.",
         },
         {
-          lead: "",
+          lead: "Pompkracht",
           text: "Built AI agents on existing back-office services (Kotlin, Spring Boot, Spring AI, Axon) to automate operational work. Helped to migrate Bitbucket → GitHub migration, GitHub Actions CI/CD, a Sonatype artifact platform, and GitOps with ArgoCD.",
+        },
+        {
+          lead: "Sirius XM",
+          text: "Developed and maintained new features for the commerce billing and entitlement of satelite radio subscriptions (Typelevel, AWS)",
         },
       ],
       skills: [
